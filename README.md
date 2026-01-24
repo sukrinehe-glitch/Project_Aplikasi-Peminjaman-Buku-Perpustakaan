@@ -11,7 +11,7 @@ Anggota : <br>
 2023240035_Muhammad Hilmi <br>
 
 Tentang Project : <br>
-Nama Aplikasi : LibGo (Library Go)<br>
+Nama Aplikasi : PublicLibrary<br>
 Tentang : Aplikasi Peminjaman Buku dengan tujuan utama Meminjam Buku Serta Mengembalikan Buku Perpustakaan <br>
 <br>
 # Fitur-fitur dan kriteria serta tambahan/opsional
@@ -34,8 +34,6 @@ Fitur-fitur :
 (Rating Angka Dan Review)<br>
 8. Denda Keterlambatan Pengembalian<br>
 (Pembayaran Denda Melalui Cash dan Cashless)<br>
-8. Dark mode & UI modern<br>
-(Pengalaman pengguna lebih nyaman)<br>
 
 Kriteria-kriteria :<br>
 
