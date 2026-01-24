@@ -11,7 +11,7 @@ Anggota : <br>
 2023240035_Muhammad Hilmi <br>
 
 Tentang Project : <br>
-Nama Aplikasi : LibGo (Library Go)<br>
+Nama Aplikasi : PublicLibrary<br>
 Tentang : Aplikasi Peminjaman Buku dengan tujuan utama Meminjam Buku Serta Mengembalikan Buku Perpustakaan <br>
 <br>
 # Fitur-fitur dan kriteria serta tambahan/opsional
@@ -28,14 +28,8 @@ Fitur-fitur :
 (Saat ada pesan baru untuk pengembalian Buku, serta untuk pesan waiting list/masa tunggu)<br>
 5. Daftar Buku Beserta Kategori Buku<br>
 (List Buku Yang Ada Diperpustakaan)<br>
-6. Favorit <br>
-(Untuk Menambahkan Daftar Buku yang ingin dibaca)<br>
-7. Review Dan Rating Buku Yang Sudah Dipinjam<br>
-(Rating Angka Dan Review)<br>
-8. Denda Keterlambatan Pengembalian<br>
-(Pembayaran Denda Melalui Cash dan Cashless)<br>
-8. Dark mode & UI modern<br>
-(Pengalaman pengguna lebih nyaman)<br>
+6. Dark Mode & UI Modern<br>
+(Tampilan Menggunakan Dark Mode dan Memiliki UI Modern)<br>
 
 Kriteria-kriteria :<br>
 
@@ -53,9 +47,7 @@ Kriteria-kriteria :<br>
 (Tetap berjalan stabil meski koneksi lemah)<br>
 7. Scalability<br>
 (Siap untuk banyak pengguna dengan server cloud)<br>
-8. Offline support<br>
-(Daftar Buku masih tampil tanpa internet)<br>
-9. Aksesibilitas<br>
+8. Aksesibilitas<br>
 (Screen reader friendly)<br>
-10. Integrasi Backend yang aman & terstruktur<br>
+9. Integrasi Backend yang aman & terstruktur<br>
 (Firebase Realtime Database / Firestore / API custom)<br>
