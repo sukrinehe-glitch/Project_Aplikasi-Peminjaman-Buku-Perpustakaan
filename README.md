@@ -47,9 +47,7 @@ Kriteria-kriteria :<br>
 (Tetap berjalan stabil meski koneksi lemah)<br>
 7. Scalability<br>
 (Siap untuk banyak pengguna dengan server cloud)<br>
-8. Offline support<br>
-(Daftar Buku masih tampil tanpa internet)<br>
-9. Aksesibilitas<br>
+8. Aksesibilitas<br>
 (Screen reader friendly)<br>
-10. Integrasi Backend yang aman & terstruktur<br>
+9. Integrasi Backend yang aman & terstruktur<br>
 (Firebase Realtime Database / Firestore / API custom)<br>
