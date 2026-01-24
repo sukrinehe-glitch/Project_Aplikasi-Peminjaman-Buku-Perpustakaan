@@ -28,12 +28,8 @@ Fitur-fitur :
 (Saat ada pesan baru untuk pengembalian Buku, serta untuk pesan waiting list/masa tunggu)<br>
 5. Daftar Buku Beserta Kategori Buku<br>
 (List Buku Yang Ada Diperpustakaan)<br>
-6. Favorit <br>
-(Untuk Menambahkan Daftar Buku yang ingin dibaca)<br>
-7. Review Dan Rating Buku Yang Sudah Dipinjam<br>
-(Rating Angka Dan Review)<br>
-8. Denda Keterlambatan Pengembalian<br>
-(Pembayaran Denda Melalui Cash dan Cashless)<br>
+6. Dark Mode & UI Modern<br>
+(Tampilan Menggunakan Dark Mode dan Memiliki UI Modern)<br>
 
 Kriteria-kriteria :<br>
 
